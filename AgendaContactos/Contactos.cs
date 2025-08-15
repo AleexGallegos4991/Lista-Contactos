@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Diagnostics.Contracts;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -45,6 +46,7 @@ namespace AgendaContactos
                     case 3:
                         break;
                     case 4:
+                        Eliminar();
                         break;
                     case 5:
                         Console.WriteLine("Saliendo...");
@@ -74,6 +76,25 @@ namespace AgendaContactos
             Contactos contacto = new Contactos(Nombre,Numero,Correo);
             contactos.Add(contacto);
             Console.WriteLine("Contacto agregado correctamente!\n");
+        }
+        public void Eliminar()
+        {
+            Console.WriteLine("\n *** Eliminar Contacto ***");
+            Console.Write("Introduce el nombre del contacto a eliminar: ");
+            string contactoEliminar = Console.ReadLine();
+            // Buscar contacto por nombre (ignorando mayúsculas/minúsculas)
+            Contactos contactoEncontrado = contactos
+                .FirstOrDefault(c => c.Nombre.Equals(contactoEliminar, StringComparison.OrdinalIgnoreCase));
+
+            if (contactoEncontrado != null)
+            {
+                contactos.Remove(contactoEncontrado);
+                Console.WriteLine($"Contacto '{contactoEncontrado.Nombre}' eliminado.");
+            }
+            else
+            {
+                Console.WriteLine("Contacto no encontrado.");
+            }
         }
     }
 }
