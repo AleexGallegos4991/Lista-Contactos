@@ -22,7 +22,33 @@ namespace AgendaContactos
         }
         public void Menu()
         {
-            Console.WriteLine("");
+            while (Opcion != 5)
+            {
+                Console.WriteLine("\nSelecciona una opcion:\n" +
+                    "1.Visualizar contactos\n" +
+                    "2.Agregar contacto\n" +
+                    "3.Buscar contacto\n" +
+                    "4.Eliminar contacto\n" +
+                    "5.SALIR");
+                Console.Write("Opcion: ");
+                Opcion = int.Parse(Console.ReadLine());
+                switch (Opcion)
+                {
+                    case 1:
+                        break;
+                    case 2:
+                        break;
+                    case 3:
+                        break;
+                    case 4:
+                        break;
+                    case 5:
+                        Console.WriteLine("Saliendo...");
+                        break;
+                    default:
+                        break;
+                }
+            }
         }
         public void Agregar(List<Contactos> contactos)
         {
