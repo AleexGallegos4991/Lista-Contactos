@@ -10,6 +10,10 @@ namespace AgendaContactos
     {
         static void Main(string[] args)
         {
+            List<Contactos> contactos = new List<Contactos>();
+            Contactos contacto = new Contactos();
+            
+            Console.ReadKey();
         }
     }
 }
