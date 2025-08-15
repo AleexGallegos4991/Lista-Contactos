@@ -3,11 +3,11 @@
   "WorkspaceRootPath": "C:\\Users\\alexg\\OneDrive\\Escritorio\\AgendaContactos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AA3546DD-FF05-4002-BD95-9515ADF4F5D9}|AgendaContactos\\AgendaContactos.csproj|C:\\Users\\alexg\\OneDrive\\Escritorio\\AgendaContactos\\agendacontactos\\contactos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AA3546DD-FF05-4002-BD95-9515ADF4F5D9}|AgendaContactos\\AgendaContactos.csproj|c:\\users\\alexg\\onedrive\\escritorio\\agendacontactos\\agendacontactos\\contactos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AA3546DD-FF05-4002-BD95-9515ADF4F5D9}|AgendaContactos\\AgendaContactos.csproj|solutionrelative:agendacontactos\\contactos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AA3546DD-FF05-4002-BD95-9515ADF4F5D9}|AgendaContactos\\AgendaContactos.csproj|c:\\users\\alexg\\onedrive\\escritorio\\agendacontactos\\agendacontactos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AA3546DD-FF05-4002-BD95-9515ADF4F5D9}|AgendaContactos\\AgendaContactos.csproj|C:\\Users\\alexg\\OneDrive\\Escritorio\\AgendaContactos\\agendacontactos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AA3546DD-FF05-4002-BD95-9515ADF4F5D9}|AgendaContactos\\AgendaContactos.csproj|solutionrelative:agendacontactos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -32,7 +32,7 @@
               "RelativeDocumentMoniker": "AgendaContactos\\Contactos.cs",
               "ToolTip": "C:\\Users\\alexg\\OneDrive\\Escritorio\\AgendaContactos\\AgendaContactos\\Contactos.cs",
               "RelativeToolTip": "AgendaContactos\\Contactos.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAswCcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACQAAAAAAAAAAAAqwCMAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-15T22:52:40.164Z",
               "EditorCaption": ""
@@ -45,7 +45,7 @@
               "RelativeDocumentMoniker": "AgendaContactos\\Program.cs",
               "ToolTip": "C:\\Users\\alexg\\OneDrive\\Escritorio\\AgendaContactos\\AgendaContactos\\Program.cs",
               "RelativeToolTip": "AgendaContactos\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-15T22:50:28.778Z",
               "EditorCaption": ""

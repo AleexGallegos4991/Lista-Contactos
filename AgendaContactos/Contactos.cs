@@ -13,6 +13,8 @@ namespace AgendaContactos
         public string Correo { get; set; }
         public int Opcion {  get; set; }
 
+        List<Contactos> contactos = new List<Contactos>();
+
         public Contactos() { }
         public Contactos(string nombre, string numero, string correo)
         {
@@ -35,8 +37,10 @@ namespace AgendaContactos
                 switch (Opcion)
                 {
                     case 1:
+                        Visualizar();
                         break;
                     case 2:
+                        Agregar();
                         break;
                     case 3:
                         break;
@@ -50,9 +54,17 @@ namespace AgendaContactos
                 }
             }
         }
-        public void Agregar(List<Contactos> contactos)
+        public void Visualizar()
         {
-            Console.WriteLine("*** Agregar Contacto ***");
+            Console.WriteLine("\n*** Lista de contactos ***");
+            foreach (var contacto in contactos)
+            {
+                Console.WriteLine($"Nombe: {contacto.Nombre} - Numero: {contacto.Numero} - Correo:{Correo}");
+            }
+        }
+        public void Agregar()
+        {
+            Console.WriteLine("\n*** Agregar Contacto ***");
             Console.Write("Introduce el nombre: ");
             Nombre = Console.ReadLine();
             Console.Write("Introduce el numero: ");
