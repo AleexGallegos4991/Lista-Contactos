@@ -44,6 +44,7 @@ namespace AgendaContactos
                         Agregar();
                         break;
                     case 3:
+                        Buscar();
                         break;
                     case 4:
                         Eliminar();
@@ -76,6 +77,25 @@ namespace AgendaContactos
             Contactos contacto = new Contactos(Nombre,Numero,Correo);
             contactos.Add(contacto);
             Console.WriteLine("Contacto agregado correctamente!\n");
+        }
+        public void Buscar()
+        {
+            Console.WriteLine("\n *** Buscar Contacto ***");
+            Console.Write("Introduce el nombre del contacto a buscar: ");
+            string contactoBuscar = Console.ReadLine();
+            // Buscar contacto por nombre (ignorando mayúsculas/minúsculas)
+            Contactos contactoEncontrado = contactos
+                .FirstOrDefault(c => c.Nombre.Equals(contactoBuscar, StringComparison.OrdinalIgnoreCase));
+
+            if (contactoEncontrado != null)
+            {
+                Console.WriteLine($"Contacto '{contactoEncontrado.Nombre}' encontrado.");
+                Console.WriteLine($"Nombe: {contactoEncontrado.Nombre} - Numero: {contactoEncontrado.Numero} - Correo:{contactoEncontrado.Correo}");
+            }
+            else
+            {
+                Console.WriteLine("Contacto no encontrado.");
+            }
         }
         public void Eliminar()
         {
