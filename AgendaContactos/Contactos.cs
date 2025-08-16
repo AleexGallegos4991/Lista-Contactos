@@ -10,14 +10,14 @@ namespace AgendaContactos
     public class Contactos
     {
         public string Nombre { get; set; }
-        public string Numero { get; set; }
+        public int Numero { get; set; }
         public string Correo { get; set; }
         public int Opcion {  get; set; }
 
         List<Contactos> contactos = new List<Contactos>();
 
         public Contactos() { }
-        public Contactos(string nombre, string numero, string correo)
+        public Contactos(string nombre, int numero, string correo)
         {
             Nombre = nombre;
             Numero = numero;
@@ -62,7 +62,7 @@ namespace AgendaContactos
             Console.WriteLine("\n*** Lista de contactos ***");
             foreach (var contacto in contactos)
             {
-                Console.WriteLine($"Nombe: {contacto.Nombre} - Numero: {contacto.Numero} - Correo:{Correo}");
+                Console.WriteLine($"Nombre: {contacto.Nombre} - Numero: {contacto.Numero} - Correo:{Correo}");
             }
         }
         public void Agregar()
@@ -71,7 +71,7 @@ namespace AgendaContactos
             Console.Write("Introduce el nombre: ");
             Nombre = Console.ReadLine();
             Console.Write("Introduce el numero: ");
-            Numero = Console.ReadLine();
+            Numero = int.Parse(Console.ReadLine());
             Console.Write("Introduce el correo: ");
             Correo = Console.ReadLine();
             Contactos contacto = new Contactos(Nombre,Numero,Correo);
@@ -90,7 +90,7 @@ namespace AgendaContactos
             if (contactoEncontrado != null)
             {
                 Console.WriteLine($"Contacto '{contactoEncontrado.Nombre}' encontrado.");
-                Console.WriteLine($"Nombe: {contactoEncontrado.Nombre} - Numero: {contactoEncontrado.Numero} - Correo:{contactoEncontrado.Correo}");
+                Console.WriteLine($"Nombre: {contactoEncontrado.Nombre} - Numero: {contactoEncontrado.Numero} - Correo:{contactoEncontrado.Correo}");
             }
             else
             {
